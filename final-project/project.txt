@@ -1,0 +1,37 @@
+Final Project: A Small Machine Learning Study
+Due on Dec 19, 2026 11:59 PM
+
+Weight: 15% of the course grade (100 points). Due: Saturday, December 19, 2026, 11:59 PM ET. Work: individual.
+
+Goal
+Carry out a small, complete machine learning study on a real dataset: pose a prediction question, compare several models, evaluate them carefully, and explain what the results mean in terms of the ideas from this course (overfitting, the bias-complexity tradeoff, sample size, regularization, margins, and so on). A careful, well-explained study of a modest problem is better than an ambitious one that is not evaluated properly.
+
+Requirements
+Problem and dataset. Choose a real, publicly available dataset with at least a few hundred examples (for example from the UCI Machine Learning Repository, Kaggle, OpenML, or sklearn.datasets). Do not use a dataset we already used in a unit notebook as your main dataset. State the prediction question and describe the data: the source, number of examples, features, labels, class balance, and any cleaning or preprocessing you did. Suggested areas: medical classification, text classification (NLP), robotics or sensor data, image recognition. Other topics are welcome.
+Models. Compare at least three approaches:
+a simple baseline (for example, always predicting the majority class, or predicting the mean for regression), and
+at least two models from the course, for example logistic or linear regression, a linear or kernel SVM, a regularized model (L1 or L2), or a small neural network.
+You may use scikit-learn or similar libraries; you do not need to implement the models from scratch.
+Evaluation.
+Keep a held-out test set that is not used for training or tuning, or use cross-validation correctly.
+Tune at least one hyperparameter (for example, the regularization strength, C, the kernel width, the polynomial degree, or the network size) using the training/validation data only, and show how performance changes as it varies.
+Report metrics suited to the problem (for example accuracy plus precision/recall or F1 for imbalanced classes, or mean squared error for regression), and report both training and test performance.
+Include at least one learning curve (performance as the training set size grows) or validation curve (performance as a hyperparameter varies).
+Analysis. Interpret your results. Which model works best, and why? Where do you see underfitting or overfitting? How do your curves relate to the bias-complexity tradeoff, sample complexity, or regularization? What are the limitations of your study, and what would you try next?
+What to submit
+Upload both files to the Final Project assignment folder:
+
+Report (PDF), 4–6 pages plus any appendix, with these sections: Introduction (the question and why it matters), Data, Methods, Results (tables and plots), Discussion (analysis connected to course concepts), Conclusion, and References (dataset source and anything else you cite).
+Jupyter notebook (.ipynb) that runs from top to bottom and shows the outputs. Include a link to the dataset or instructions for downloading it.
+You may use AI tools to help with coding or writing, but you are responsible for the correctness of your work and must be able to explain every result. Note in your report which tools you used and how.
+
+Optional check-in
+If you'd like feedback before you start, email Prof. Benjamin a short paragraph (your dataset and question) by Monday, November 30. This is optional and not graded.
+
+Grading rubric (100 points)
+Criterion	Excellent	Good	Developing	Missing or weak
+1. Problem and data (15)	13–15: Clear, well-motivated question; dataset fully described (source, size, features, labels, class balance); preprocessing explained and justified.	10–12: Question and data described, with minor gaps.	5–9: Question vague or data description incomplete.	0–4: No clear question or dataset description.
+2. Models and implementation (25)	22–25: Baseline plus at least two course models, correctly implemented; the notebook runs top to bottom with outputs.	17–21: All required models present, with minor implementation issues.	9–16: Missing the baseline or a model, or significant errors.	0–8: Little working code.
+3. Evaluation and experiments (25)	22–25: Proper held-out test set or cross-validation; hyperparameter tuned on training/validation data only; appropriate metrics; training and test results; a learning or validation curve.	17–21: Sound evaluation, with one element thin or missing.	9–16: Evaluation flawed (for example, tuning on the test set) or several elements missing.	0–8: Little or no valid evaluation.
+4. Analysis and connection to theory (20)	18–20: Insightful interpretation of the results; clearly connected to course concepts (overfitting, bias-complexity, sample size, regularization); limitations and next steps discussed.	14–17: Reasonable interpretation with some connection to theory.	7–13: Mostly restates numbers, with little explanation.	0–6: No real analysis.
+5. Report quality (15)	13–15: Well organized, 4–6 pages, all sections present; clear labeled figures and tables; sources cited.	10–12: Clear, with minor organization or presentation issues.	5–9: Hard to follow, or missing sections.	0–4: No report, or very incomplete.
